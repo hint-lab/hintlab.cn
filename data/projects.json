@@ -1120,6 +1120,126 @@
     }
   },
   {
+    "slug": "leuka",
+    "name": "Leuka",
+    "label": "Leuka",
+    "theme": "purple",
+    "link": "https://leuka.hintlab.cn/",
+    "video": "",
+    "logo": "",
+    "statusTone": "published",
+    "status": {
+      "zh": "网站已上线",
+      "en": "Website online",
+      "ja": "ウェブサイト公開中"
+    },
+    "description": {
+      "zh": "围绕白血病研究文献、主题与证据记录的研究空间。",
+      "en": "A research space for leukemia literature, topics, and evidence records.",
+      "ja": "白血病研究の文献・トピック・根拠記録を扱う研究スペース。"
+    },
+    "papers": [],
+    "detail": {
+      "tagline": {
+        "zh": "面向白血病研究的独立在线空间。",
+        "en": "An independent online space for leukemia research.",
+        "ja": "白血病研究に向けた独立したオンラインスペース。"
+      },
+      "overview": {
+        "zh": "Leuka 是面向白血病研究的独立网站，目前通过 leuka.hintlab.cn 提供访问，围绕研究文献、主题组织与证据记录展开。HintLab 官网仅登记项目入口；负责人、论文、评测及其他成果信息以项目团队后续提供为准。",
+        "en": "Leuka is an independent website for leukemia research, available at leuka.hintlab.cn, with a focus on research literature, topic organization, and evidence records. The HintLab website registers the project entry point; team members, publications, evaluations, and other outcomes remain to be supplied by the project team.",
+        "ja": "Leukaは白血病研究向けの独立したウェブサイトで、leuka.hintlab.cnからアクセスでき、研究文献・トピック整理・根拠記録を扱います。HintLabのウェブサイトはプロジェクト入口を登録するもので、メンバー・論文・評価・その他の成果はプロジェクトチームからの情報を待って追記します。"
+      },
+      "highlights": {
+        "zh": [
+          "通过独立网站提供白血病研究主题入口。",
+          "围绕研究文献、主题与证据记录组织相关资料。",
+          "论文、评测和其他研究成果尚未在 HintLab 官网登记。"
+        ],
+        "en": [
+          "Provides a dedicated entry point for leukemia research through an independent website.",
+          "Organizes materials around research literature, topics, and evidence records.",
+          "Papers, evaluations, and other research outcomes have not yet been registered on the HintLab website."
+        ],
+        "ja": [
+          "独立したウェブサイトから白血病研究のトピックにアクセスできます。",
+          "研究文献・トピック・根拠記録を中心に資料を整理します。",
+          "論文・評価・その他の研究成果は、まだHintLabのウェブサイトに登録されていません。"
+        ]
+      },
+      "sections": [
+        {
+          "title": {
+            "zh": "驱动原因",
+            "en": "Motivation",
+            "ja": "動機"
+          },
+          "body": {
+            "zh": "白血病研究相关文献和证据持续增加，研究者需要按主题梳理资料，并尽可能追溯原始来源和核验状态。",
+            "en": "As leukemia research literature and evidence continue to grow, researchers need ways to organize materials by topic and trace original sources and verification status where possible.",
+            "ja": "白血病研究の文献と根拠は増え続けており、研究者はトピックごとに資料を整理し、可能な限り一次情報と検証状態を追跡する必要があります。"
+          }
+        },
+        {
+          "title": {
+            "zh": "做了什么",
+            "en": "What We Built",
+            "ja": "構築内容"
+          },
+          "body": {
+            "zh": "Leuka 以独立网站承载白血病研究资料与相关记录。HintLab 官网负责项目导航，不替代站内功能说明，也不将网站入口视为研究结论。",
+            "en": "Leuka hosts leukemia research materials and related records as an independent website. The HintLab website provides project navigation only; it does not replace the site's own documentation or treat the web entry as a research conclusion.",
+            "ja": "Leukaは白血病研究の資料と関連記録を独立したウェブサイトで提供します。HintLabのウェブサイトはプロジェクト案内のみを担い、サイト内の機能説明を代替せず、ウェブ入口を研究上の結論とみなしません。"
+          }
+        },
+        {
+          "title": {
+            "zh": "成果如何",
+            "en": "Outcomes",
+            "ja": "成果"
+          },
+          "body": {
+            "zh": "网站已可通过 hintlab.cn 子域名访问。论文、系统评测、临床验证及其他正式成果尚未在 HintLab 官网登记。",
+            "en": "The website is accessible through a hintlab.cn subdomain. Papers, system evaluations, clinical validation, and other formal outcomes have not yet been registered on the HintLab website.",
+            "ja": "ウェブサイトはhintlab.cnのサブドメインからアクセスできます。論文・システム評価・臨床検証・その他の正式な成果は、まだHintLabのウェブサイトに登録されていません。"
+          }
+        }
+      ]
+    },
+    "research": {
+      "question": {
+        "zh": "如何围绕白血病研究组织持续增长的文献、主题与证据记录，并保留可追溯来源？",
+        "en": "How can growing leukemia literature, topics, and evidence records be organized while preserving traceable sources?",
+        "ja": "増え続ける白血病研究の文献・トピック・根拠記録を、追跡可能な情報源を保ちながらどう整理するか。"
+      },
+      "hypothesis": {
+        "zh": "将文献、主题和证据记录建立关联，可能帮助研究者更系统地梳理研究脉络并核查资料来源。",
+        "en": "Connecting literature, topics, and evidence records may help researchers map research themes more systematically and check sources.",
+        "ja": "文献・トピック・根拠記録を関連付けることで、研究の流れを体系的に把握し、情報源を確認しやすくなる可能性があります。"
+      },
+      "system": {
+        "zh": "Leuka 是独立运行的研究网站；具体功能、数据范围和开放权限以站内说明为准。",
+        "en": "Leuka operates as an independent research website; its features, data scope, and access permissions are defined by the site itself.",
+        "ja": "Leukaは独立して運用される研究ウェブサイトです。機能・データ範囲・アクセス権限はサイト内の説明に従います。"
+      },
+      "evidence": {
+        "zh": "目前可确认的是网站入口可以访问；尚未在 HintLab 官网登记论文、评测或临床研究证据。",
+        "en": "The accessible website entry is currently confirmed; no papers, evaluations, or clinical research evidence have been registered on the HintLab website.",
+        "ja": "現在確認できるのはウェブサイト入口が利用可能なことです。論文・評価・臨床研究の根拠はHintLabのウェブサイトに登録されていません。"
+      },
+      "limitations": {
+        "zh": "网站可访问不等于其中资料已经过完整核验，也不构成临床建议或有效性证明。",
+        "en": "Website accessibility does not mean all materials have been fully verified, nor does it constitute clinical advice or proof of effectiveness.",
+        "ja": "ウェブサイトにアクセスできることは、資料が十分に検証済みであることを意味せず、臨床的助言や有効性の証明にもなりません。"
+      },
+      "openProblems": {
+        "zh": "如何持续评估文献与证据质量、处理来源冲突，并让研究者清楚区分已核验与待核验内容？",
+        "en": "How can literature and evidence quality be assessed continuously, source conflicts handled, and verified versus unverified content clearly distinguished?",
+        "ja": "文献と根拠の品質を継続的に評価し、情報源の矛盾を扱い、検証済みと未検証の内容を明確に区別するにはどうすればよいか。"
+      }
+    }
+  },
+  {
     "slug": "chinese-law-translation",
     "name": "ChineseLawTranslation",
     "label": "CLT",
