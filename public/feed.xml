@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>H!NT Lab · Publications</title>
+    <link>https://www.hintlab.cn/publication/</link>
+    <description>Selected papers and conference output from H!NT Lab, Shanghai University.</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Fri, 18 Dec 2026 07:22:24 GMT</lastBuildDate>
+    <atom:link href="https://www.hintlab.cn/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DSSG: Decoupled structural synergy for cross-view generative heterogeneous graph representation learning</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0020025526009242</link>
+      <guid isPermaLink="false">yao2027dssg</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Yao, Min, Li, Weimin, Liu, Fangfang, Pan, Quanke, Wang, Hao, Wang, Can — Information Sciences (SCI Q1/CCF-B) · INS</description>
+    </item>
+    <item>
+      <title>Deontic Drift in Japanese Translations of the Chinese Civil Code: A Human–LLM Comparison of Deontic Marker Distributions</title>
+      <link>https://journals.sagepub.com/doi/10.1177/21582440261499300</link>
+      <guid isPermaLink="false">meng2026deontic-drift</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Meng, Lingyi, Wang, Hao* — Sage Open (SSCI Q1) · SAGE Open</description>
+    </item>
+    <item>
+      <title>DeepTrans Studio: Turning Expert Interventions into Shared Team Knowledge in Agentic Translation Workflows</title>
+      <link>https://dl.acm.org/doi/10.1145/3785651.3831415</link>
+      <guid isPermaLink="false">lian2026deeptrans</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Lian, Ziyang, Zhang, Qingya, Wang, Hao*, Xiong, Huiwen, Yang, Qi, Meng, Lingyi, Gu, Xiaoyi, Wang, Rui — CSCW</description>
+    </item>
+    <item>
+      <title>Beyond Multi-Agent Translation: Engineering Fidelity in Legislative Text Translation via Hierarchical Control</title>
+      <link>https://link.springer.com/article/10.1007/s10506-026-09529-2</link>
+      <guid isPermaLink="false">todo2026beyond-multi-agent-translation</guid>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Meng, Lingyi, Lian, Ziyang, Wang, Hao*, Yang, Qi, Chen, Yuqian, Idlkaid, Mohammed — Artificial Intelligence and Law (SCI Q2/SSCI Q1) · ARTI</description>
+    </item>
+    <item>
+      <title>BabelDOC: Better Layout-Preserving PDF Translation via Intermediate Representation</title>
+      <link>https://aclanthology.org/2026.acl-demo.25/</link>
+      <guid isPermaLink="false">qi2026babeldoc</guid>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Yang, Qi, Ma, Xiangyao, Wang, Xiao, Wang, Hao*, Wang, Rui — ACL</description>
+    </item>
+    <item>
+      <title>QAlign-RAG: Causal-Aware Pseudo-Question Generation and Debate-Driven Verification for Medical RAG</title>
+      <link>https://link.springer.com/chapter/10.1007/978-981-92-2852-2_13</link>
+      <guid isPermaLink="false">liu2026qalign-rag</guid>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Liu, Maolin, Yang, Qi, Wang, Hao* — KSEM</description>
+    </item>
+    <item>
+      <title>Multimodal Global Semantics-Based Triple-Fusion Branch Framework for Fake News Detection</title>
+      <link>https://ieeexplore.ieee.org/document/11711414</link>
+      <guid isPermaLink="false">jiang2026triple-fusion</guid>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <description>Jiang, Yue, Li, Weimin, Feng, Yifan, Wang, Hao, Pan, Quanke, Luvembe, Alex Munyole, Jin, Qun — IEEE Transactions on Computational Social Systems (SCI Q2/CCF-C) · TCSS</description>
+    </item>
+    <item>
+      <title>Drift-Proof RAG: Contrastive Hypothesis and Debate for Robust Rare Disease Diagnosis</title>
+      <link>https://www.hintlab.cn/publication/</link>
+      <guid isPermaLink="false">yang2026drift-proof-rag</guid>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <description>Yang, Qi, Wang, Hao*, Liu, Maolin, Liu, Ruibin — BIBM</description>
+    </item>
+    <item>
+      <title>S2-CoGNN: A heterogeneous graph representation learning framework based on spectral-spatial synergy and reliable structure distillation</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0950705126017168</link>
+      <guid isPermaLink="false">zhu2026s2-cognn</guid>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <description>Zhu, Xiaoying, Li, Weimin, Wang, Hao, Pan, Quanke, Wang, Can — Knowledge-Based Systems (SCI Q1/CCF-C) · KBS</description>
+    </item>
+    <item>
+      <title>DeepMed Search: An Open-Source Agentic Platform for Medical Deep Research with Introspective Verification</title>
+      <link>https://www.ijcai.org/proceedings/2026/978</link>
+      <guid isPermaLink="false">liu2026deepmed</guid>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <description>Liu, Maolin, Xu, Fanyu, Xu, Ruoqing, Zhang, JiaHang, Wang, Hao*, Wang, Rui — IJCAI</description>
+    </item>
+    <item>
+      <title>HeterMV: Multi-view reasoning over source-aware heterogeneous evidence graph for multi-source fact verification</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306457326001007</link>
+      <guid isPermaLink="false">gu2026hetermv</guid>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <description>Gu, Junnan, Li, Weimin*, Liu, Fangfang, Liu, Wei, Wang, Hao — Information Processing &amp; Management (SCI Q1/SSCI Q1/CCF-B) · IPM</description>
+    </item>
+    <item>
+      <title>MoE-TextDiffuser: Fine-grained control of font and color in visual text rendering</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S092523122600528X</link>
+      <guid isPermaLink="false">chen2026moe-textdiffuser</guid>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <description>Chen, Bin, Liu, Maolin, Wang, Hao* — Neurocomputing (SCI Q1/CCF-C) · NEUCO</description>
+    </item>
+    <item>
+      <title>Mixed Information Bottleneck for Location Metonymy Resolution Using Pre-trained Language Models</title>
+      <link>https://dl.acm.org/doi/10.1145/3774933</link>
+      <guid isPermaLink="false">wang2025metonymy</guid>
+      <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
+      <description>Wang, Hao, Li, Tang, Du, Siyuan, Wei, Xiao* — ACM Transactions on Asian and Low-Resource Language Information Processing (SCI Q3/CCF-C) · TALLIP</description>
+    </item>
+    <item>
+      <title>Building from Scratch: A Multi-Agent Framework with Human-in-the-Loop for Multilingual Legal Terminology Mapping</title>
+      <link>https://link.springer.com/article/10.1007/s10506-025-09490-6</link>
+      <guid isPermaLink="false">meng2025building</guid>
+      <pubDate>Sat, 01 Nov 2025 00:00:00 GMT</pubDate>
+      <description>Meng, Lingyi, Liu, Maolin, Wang, Hao*, Cheng, Yilan, Yang, Qi, Mohanmmed, Idlkaid — Artificial Intelligence and Law (SCI Q2/SSCI Q1) · ARTI</description>
+    </item>
+    <item>
+      <title>Reading between the lines: How eye-tracking data can inform reading strategies for large language models</title>
+      <link>https://ieeexplore.ieee.org/document/11084588</link>
+      <guid isPermaLink="false">wang2025reading</guid>
+      <pubDate>Mon, 01 Sep 2025 00:00:00 GMT</pubDate>
+      <description>Wang, Hao, Wang, Qingxuan, Zhang, Huiran, Zhu, Pinpin* — ICIP</description>
+    </item>
+    <item>
+      <title>FC-RENDER: Adaptive Font- and Color-Aware Text Diffusion Model</title>
+      <link>https://ieeexplore.ieee.org/document/11084436</link>
+      <guid isPermaLink="false">chen2025fc-render</guid>
+      <pubDate>Mon, 01 Sep 2025 00:00:00 GMT</pubDate>
+      <description>Chen, Bin, Wang, Hao*, Zhang, Xilin, Zhu, Pinpin — ICIP</description>
+    </item>
+    <item>
+      <title>InfoDesignLM: An LLM for Interactive and Controllable Infographic Designing Through Text</title>
+      <link>https://link.springer.com/chapter/10.1007/978-3-032-04614-7_12</link>
+      <guid isPermaLink="false">zhang2025infodesignlm</guid>
+      <pubDate>Mon, 01 Sep 2025 00:00:00 GMT</pubDate>
+      <description>Zhang, Xilin, Wang, Hao, Dai, Jianbiao, Zhu, Pinpin* — ICDAR</description>
+    </item>
+    <item>
+      <title>HiDReader: Human-Inspired Document Reading Agent via Reinforcement Learning</title>
+      <link>https://link.springer.com/chapter/10.1007/978-3-032-04614-7_14</link>
+      <guid isPermaLink="false">wang2025hidreader</guid>
+      <pubDate>Mon, 01 Sep 2025 00:00:00 GMT</pubDate>
+      <description>Wang, Changqing, Wang, Hao*, Zhu, Pinpin, Zhang, Huiran — ICDAR</description>
+    </item>
+    <item>
+      <title>Cognitive Insights into Document Comprehension: The Role of Reading Order and Visual Attention in Human and Large Language Models</title>
+      <link>https://escholarship.org/uc/item/6mx1z1r4</link>
+      <guid isPermaLink="false">wang2025cogscinsights</guid>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 GMT</pubDate>
+      <description>Wang, Qingxuan, Wang, Hao*, Zhang, Huiran, Chu, Chenhui, Wang, Rui, Zhu, Pinpin — CogSci</description>
+    </item>
+    <item>
+      <title>Exploring multi-granularity contextual semantics for fully inductive knowledge graph completion</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0957417424022747</link>
+      <guid isPermaLink="false">WANG2025125407</guid>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 GMT</pubDate>
+      <description>Wang, Jingchao, Li, Weimin, Luvembe, Alex Munyole, Yu, Xiao, Zhang, Xinyi, Liu, Fangyu, Liu, Fangfang, Wang, Hao, Wang, Zhenhai, Jin, Qun — Expert Systems with Applications (SCI Q1/CCF-C) · ESWA</description>
+    </item>
+    <item>
+      <title>Towards Human-Like Machine Comprehension: Few-Shot Relational Learning in Visually-Rich Documents</title>
+      <link>https://aclanthology.org/2024.lrec-main.1439/</link>
+      <guid isPermaLink="false">wang-etal-2024-towards-human-like</guid>
+      <pubDate>Wed, 01 May 2024 00:00:00 GMT</pubDate>
+      <description>Wang, Hao, Li, Tang, Chu, Chenhui, Wang, Rui, Zhu, Pinpin — COLING</description>
+    </item>
+    <item>
+      <title>Open-domain event schema induction via weighted attentive hypergraph neural network</title>
+      <link>https://onlinelibrary.wiley.com/doi/10.1002/cpe.8029</link>
+      <guid isPermaLink="false">DBLP:journals/concurrency/QinWL24</guid>
+      <pubDate>Thu, 01 Feb 2024 00:00:00 GMT</pubDate>
+      <description>Qin, Wei, Wang, Hao, Luo, Xiangfeng — Concurrency and Computation: Practice and Experience (SCI Q3/CCF-C) · CCPE</description>
+    </item>
+    <item>
+      <title>Vision-Enhanced Semantic Entity Recognition in Document Images via Visually-Asymmetric Consistency Learning</title>
+      <link>https://aclanthology.org/2023.emnlp-main.973/</link>
+      <guid isPermaLink="false">wang_emnlp2023a</guid>
+      <pubDate>Fri, 01 Dec 2023 00:00:00 GMT</pubDate>
+      <description>Wang, Hao, Chen, Xiahua, Wang, Rui, Chu, Chenhui — EMNLP</description>
+    </item>
+    <item>
+      <title>DocTrack: A Visually-Rich Document Dataset Really Aligned with Human Eye Movement for Machine Reading</title>
+      <link>https://aclanthology.org/2023.findings-emnlp.344/</link>
+      <guid isPermaLink="false">wang_emnlp2023b</guid>
+      <pubDate>Fri, 01 Dec 2023 00:00:00 GMT</pubDate>
+      <description>Wang, Hao, Wang, Qingxuan, Li, Yue, Wang, Changqing, Chu, Chenhui, Wang, Rui — EMNLP</description>
+    </item>
+    <item>
+      <title>Few-Shot Link Prediction using Variational Heterogeneous Attention Networks</title>
+      <link>https://doi.org/10.18293/seke2023-201</link>
+      <guid isPermaLink="false">10027978</guid>
+      <pubDate>Sat, 01 Jul 2023 00:00:00 GMT</pubDate>
+      <description>Tao, Xi, Wang, Hao, Luo, Xiangfeng, Zhu, Pinpin — SEKE</description>
+    </item>
+    <item>
+      <title>Enhancing Answer Selection via Ad-Hoc Knowledge Extraction from Unstructured Web Texts</title>
+      <link>https://www.worldscientific.com/doi/10.1142/s0218194023500201</link>
+      <guid isPermaLink="false">DBLP:journals/ijseke/GuLW23</guid>
+      <pubDate>Mon, 01 May 2023 00:00:00 GMT</pubDate>
+      <description>Gu, Shengwei, Luo, Xiangfeng, Wang, Hao — International Journal of Software Engineering and Knowledge Engineering (SCI Q4/CCF-C) · JSEKE</description>
+    </item>
+    <item>
+      <title>An end-to-end neural framework using coarse-to-fine-grained attention for overlapping relational triple extraction</title>
+      <link>https://doi.org/10.1017/s1351324923000050</link>
+      <guid isPermaLink="false">Su2023AnEN</guid>
+      <pubDate>Wed, 01 Feb 2023 00:00:00 GMT</pubDate>
+      <description>Su, Huizhe, Wang, Hao, Luo, Xiangfeng, Xie, Shaorong — Natural Language Engineering (SCI/A&amp;HCI/SSCI; JCR Q1/CCF-C) · NLE</description>
+    </item>
+    <item>
+      <title>Dual-VIE: dual-level graph attention network for visual information extraction</title>
+      <link>https://link.springer.com/chapter/10.1007/978-3-031-20862-1_31</link>
+      <guid isPermaLink="false">Zhang2022DualVIEDG</guid>
+      <pubDate>Tue, 01 Nov 2022 00:00:00 GMT</pubDate>
+      <description>Zhang, Junwei, Wang, Hao*, Luo, Xiangfeng — PRICAI</description>
+    </item>
+    <item>
+      <title>Joint semantic embedding with structural knowledge and entity description for knowledge representation learning</title>
+      <link>https://link.springer.com/article/10.1007/s00521-022-07923-w</link>
+      <guid isPermaLink="false">Wei2022JointSE</guid>
+      <pubDate>Sat, 01 Oct 2022 00:00:00 GMT</pubDate>
+      <description>Wei, Xiao, Zhang, Yunong, Wang, Hao* — Neural Computing and Applications (SCI Q2/CCF-C) · NCAA</description>
+    </item>
+    <item>
+      <title>An empirical study of incorporating syntactic constraints into BERT-based location metonymy resolution</title>
+      <link>https://doi.org/10.1017/s135132492200033x</link>
+      <guid isPermaLink="false">Wang2022AnES</guid>
+      <pubDate>Mon, 01 Aug 2022 00:00:00 GMT</pubDate>
+      <description>Wang, Hao, Du, Siyuan, Zheng, Xiangyu, Meng, Lingyi — Natural Language Engineering (SCI/A&amp;HCI/SSCI; JCR Q1/CCF-C) · NLE</description>
+    </item>
+  </channel>
+</rss>

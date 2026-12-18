@@ -1,10 +1,15 @@
 import PublicationPage from '../../components/PublicationPage';
 import type { Metadata } from 'next';
+import { pageMetadata } from '../../lib/seo';
 
-export const metadata: Metadata = {
-  title: '研究業績 | H!NT Lab',
-  description: 'H!NT Labの代表的な論文・国際会議成果'
-};
+export const metadata: Metadata = pageMetadata({
+    title: '研究業績 | H!NT Lab',
+    description: 'H!NT Labの代表的な論文・国際会議成果',
+    locale: 'ja',
+    zh: '/publication/',
+    en: '/en/publication/',
+    ja: '/ja/publication/',
+});
 
 export default function PublicationJA() {
   return (

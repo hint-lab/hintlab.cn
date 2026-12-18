@@ -1,4 +1,16 @@
+import type { Metadata } from 'next';
 import PublicationPage from '../components/PublicationPage';
+import { pageMetadata } from '../lib/seo';
+
+export const metadata: Metadata = pageMetadata({
+    title: '研究成果 · H!NT Lab',
+    description: '按年份整理实验室近年来发表的代表性论文与会议成果。',
+    locale: 'zh',
+    zh: '/publication/',
+    en: '/en/publication/',
+    ja: '/ja/publication/',
+});
+
 
 export default function PublicationZH() {
   return (

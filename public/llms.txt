@@ -1,0 +1,39 @@
+# H!NT Lab
+
+> H!NT Lab (Human–AI iNTegration Lab, 人机智能融合实验室) is a research lab at the School of Computer Engineering and Science, Shanghai University. We study how people and AI understand, decide, and create together in complex, open, and uncertain real-world environments.
+
+## Main pages
+
+- [Home (中文)](https://www.hintlab.cn/): lab overview, research areas, projects, publications, prospective-student notes, contact.
+- [Home (English)](https://www.hintlab.cn/en/): English version of the lab homepage.
+- [Home (日本語)](https://www.hintlab.cn/ja/): Japanese version of the lab homepage.
+- [Research Projects](https://www.hintlab.cn/projects/): project list with links to detail pages.
+- [Publications](https://www.hintlab.cn/publication/): selected papers and conference output, organized by year.
+- [Team](https://www.hintlab.cn/team/): lab members and graduate students.
+- [Hao WANG (王昊)](https://www.hintlab.cn/people/wang_hao/): associate professor profile, courses, admissions notes, contact.
+- [RSS feed](https://www.hintlab.cn/feed.xml): recent publications as RSS 2.0.
+- [Sitemap](https://www.hintlab.cn/sitemap.xml): full list of pages in 中文 / English / 日本語.
+
+## Projects
+
+- RunOS — AI-native operating system for enterprise and cross-border logistics workflows.
+- HetuOS — intelligent operating system for urban social governance and public services.
+- SEA Law — Southeast Asia legal corpus research workspace (https://sea-law.hintlab.cn/).
+- EEG UI Design — EEG feedback in AI interface design.
+- Embodied Parallel Operation — human-in-the-loop embodied operation with a robot dog platform.
+- Deepling — research and engineering platform (https://www.deepling.tech/).
+- BabelDOC — document translation tool (https://github.com/funstory-ai/BabelDOC).
+- DeepTrans Studio — translation research workspace (https://deeptrans.hintlab.cn/).
+- DeepMed Search — medical evidence search (https://deepmed.hintlab.cn/).
+- Leuka — leukemia evidence knowledge base (https://leuka.hintlab.cn/).
+- Chinese Law Translation — Chinese legal text translation (https://www.chineselawtranslation.com/).
+
+## Prospective students
+
+Shanghai University's School of Computer Engineering and Science offers courses in Chinese only and requires an HSK-5 Chinese score. Applicants holding HSK-4 or above may first contact the International Exchange College (College of International Education) office at Shanghai University to confirm eligibility, then contact Prof. Hao Wang.
+
+## Contact
+
+- Email: wang-hao@shu.edu.cn
+- Address: Room 1019, CES Building, No. 99 Shangda Road, Baoshan District, Shanghai 200444, China
+- GitHub: https://github.com/hint-lab

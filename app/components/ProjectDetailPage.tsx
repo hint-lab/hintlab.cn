@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowLeft, ExternalLink, FileText, PlayCircle } from 'lucide-react';
+import { ArrowLeft, ExternalLink, FileText, LockKeyhole, PlayCircle } from 'lucide-react';
 import type { Dict } from '../lib/i18n';
 import { getProject, researchFields } from '../lib/projects';
 
@@ -18,6 +18,7 @@ const labels = {
     outputs: '项目产出',
     video: '视频介绍',
     website: '项目网站',
+    internal: '内部研究 · 暂无公开网站',
     paper: '论文',
     notFound: '项目不存在',
     research: '研究问题与工程证据',
@@ -31,6 +32,7 @@ const labels = {
     outputs: 'Outputs',
     video: 'Video',
     website: 'Website',
+    internal: 'Internal research · no public site yet',
     paper: 'Paper',
     notFound: 'Project Not Found',
     research: 'Research questions and engineering evidence',
@@ -44,6 +46,7 @@ const labels = {
     outputs: '成果',
     video: '動画',
     website: 'ウェブサイト',
+    internal: '学内研究・公開サイト準備中',
     paper: '論文',
     notFound: 'プロジェクトが見つかりません',
     research: '研究課題と実装の根拠',
@@ -100,6 +103,12 @@ export default function ProjectDetailPage({ t, locale, slug, homeHref }: Project
                   <ExternalLink size={14} />
                   {L.website}
                 </a>
+              )}
+              {!project.link && (
+                <span className="project-link project-link-static">
+                  <LockKeyhole size={14} />
+                  {L.internal}
+                </span>
               )}
               {project.video && (
                 <a href="#project-video" className="project-link">

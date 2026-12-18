@@ -1,11 +1,11 @@
 import Link from 'next/link';
-import { ArrowRight, ExternalLink, FileText, PlayCircle } from 'lucide-react';
+import { ArrowRight, ExternalLink, FileText, LockKeyhole, PlayCircle } from 'lucide-react';
 import type { Locale, ProjectView } from '../lib/projects';
 
 const labels = {
-  zh: { details: '项目详情', website: '网站', video: '视频' },
-  en: { details: 'Project details', website: 'Website', video: 'Video' },
-  ja: { details: 'プロジェクト詳細', website: 'ウェブサイト', video: '動画' },
+  zh: { details: '项目详情', website: '网站', video: '视频', internal: '内部研究 · 暂无公开网站' },
+  en: { details: 'Project details', website: 'Website', video: 'Video', internal: 'Internal research · no public site yet' },
+  ja: { details: 'プロジェクト詳細', website: 'ウェブサイト', video: '動画', internal: '学内研究・公開サイト準備中' },
 };
 
 export function projectHref(locale: Locale, slug: string) {
@@ -27,6 +27,7 @@ export default function ProjectCard({ project, locale }: { project: ProjectView;
         <div className="project-actions">
           <Link href={href} className="project-link"><ArrowRight size={14} />{L.details}</Link>
           {project.link && <a href={project.link} target="_blank" rel="noopener noreferrer" className="project-link"><ExternalLink size={14} />{L.website}</a>}
+          {!project.link && <span className="project-link project-link-static"><LockKeyhole size={14} />{L.internal}</span>}
           {project.video && <a href={project.video} target="_blank" rel="noopener noreferrer" className="project-link"><PlayCircle size={14} />{L.video}</a>}
           {project.papers.map((paper) => paper.href ? (
             <a key={`${paper.label}-${paper.href}`} href={paper.href} className="project-link"><FileText size={14} />{paper.label}</a>
